@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALU Operations Demonstrator | COA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>ALU Operations Demonstrator</h1>
+    <p>Subject: Computer Organization and Architecture</p>
+
+    <div class="inputs">
+      <label>Operand A:
+        <input type="number" id="inputA" placeholder="Enter first number">
+      </label>
+      <label>Operand B:
+        <input type="number" id="inputB" placeholder="Enter second number">
+      </label>
+      <label>Operation:
+        <select id="operation">
+          <option value="add">Addition (A + B)</option>
+          <option value="sub">Subtraction (A - B)</option>
+          <option value="and">AND</option>
+          <option value="or">OR</option>
+          <option value="xor">XOR</option>
+          <option value="not">NOT (A)</option>
+          <option value="lsl">Shift Left (A << 1)</option>
+          <option value="lsr">Shift Right (A >> 1)</option>
+        </select>
+      </label>
+      <button id="computeBtn">Compute</button>
+      <button id="resetBtn" class="ghost">Reset</button>
+    </div>
+
+    <div class="output">
+      <h2>Result</h2>
+      <p><strong>Binary:</strong> <span id="outBin">—</span></p>
+      <p><strong>Decimal:</strong> <span id="outDec">—</span></p>
+      <p><strong>Hex:</strong> <span id="outHex">—</span></p>
+
+      <h3>Flags</h3>
+      <p>Z (Zero): <span id="flagZ">—</span> |
+         S (Sign): <span id="flagS">—</span> |
+         C (Carry): <span id="flagC">—</span> |
+         V (Overflow): <span id="flagV">—</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
